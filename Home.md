@@ -1,6 +1,6 @@
 # Welcome to the GamingChatPHP documentation!
 
-To see the instalation of the api check the [README](https://github.com/luigiMinardi/GamingChatPHP).
+To see the instalation of the api check the [README](https://github.com/luigiMinardi/GamingChatPHP#gaming-chat-with-php).
 
 To use the deployed API, the base endpoint is `https://lug-php.herokuapp.com/api`. When you see `<path>:<port>` on the documentation just think of it at the base endpoint.
 
@@ -17,8 +17,17 @@ I personally recommend you to take a look at this page and the installation (if 
   * [Endpoints Dictionary](./Home#endpoints-acronyms-dictionary)
 ---
 🚩 **Endpoints**
-<!--
 * [**Users**](./Users) 👥
+
+* [**Games**](./Games) 🎮
+
+* [**Parties**](./Parties) 🎉
+
+* [**Messages**](./Messages) 💬
+
+* [**Members**](./Members) 👥
+
+<!--
   <details><summary><a href="./Users_post">POST</a></summary>
 
     * [Create New User](./Users_post#creating-one-normal-user)
