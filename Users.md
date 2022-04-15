@@ -28,17 +28,17 @@ Example: `http://localhost:8000/api/users`, `path` is `http://localhost`, `port`
 
 <!-- To see the expected response click on the function, you'll be redirected to the page that specifies its behavior. -->
 
-The path `/` is for the default endpoint, whatever after it will be after the default endpoint (`/email` => `<path>:<port>/users/email`)
+The path `/` is for the default endpoint, whatever after it will be after the default endpoint (`/login` => `<path>:<port>/users/login`)
 
 | method |            function             | path            | check |
 | :----- | :-----------------------------: | :-------------- | :---: |
 | POST   |        `create new user`        | /               |       |
 | POST   |        `login the user`         | /login          |       |
 | POST   |        `logout the user`        | /logout         | auth  |
-| GET    |       `return all users`        | /               | auth  |
-| GET    | `return user with specified pk` | /:pk\<integer\> | auth  |
-| PUT    | `change user with specified pk` | /:pk\<integer\> | auth  |
-| DELETE | `delete user with specified pk` | /:pk\<integer\> | auth  |
+| GET    |       `return all users`        | /               |       |
+| GET    | `return user with specified pk` | /:pk\<integer\> |       |
+| PUT    | `change user with specified pk` | /:pk\<integer\> |       |
+| DELETE | `delete user with specified pk` | /:pk\<integer\> |       |
 
 <!--
 
