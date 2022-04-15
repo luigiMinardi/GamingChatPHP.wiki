@@ -1,0 +1,1 @@
+[Home](./Home) | [Users](./Users) | [Games](./Games) | [Parties](./Parties) | [Messages](./Messages) | [Members](./Members)
